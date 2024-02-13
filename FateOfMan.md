@@ -18,7 +18,7 @@ This wiki serves as a comprehensive resource for residents of our Martian colony
 
 **Habitats and Infrastructure**: Explore the intricacies of our colony's living spaces and supporting infrastructure. From habitat domes to underground shelters, discover the structures designed to protect us from Mars' harsh environment, along with the systems in place to maintain life support and facilitate daily activities.
 
-**Construction**: Discover the techniques and materials utilized in the construction of our colony's various facilities and structures. From Martian regolith utilization to 3D printing technology, explore the innovative methods employed to build and maintain our colony on the Red Planet.
+**[Construction](construction)**: Discover the techniques and materials utilized in the construction of our colony's various facilities and structures. From Martian regolith utilization to 3D printing technology, explore the innovative methods employed to build and maintain our colony on the Red Planet.
 
 **Food Production**: Delve into the techniques and technologies utilized for food cultivation on Mars. From hydroponics to aeroponics, explore the methods employed to grow crops in the challenging Martian soil, ensuring the sustainability of our food supply.
 
