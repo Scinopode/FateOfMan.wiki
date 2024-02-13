@@ -10,8 +10,6 @@ Our Martian colony represents a bold endeavor in human exploration and colonizat
 
 ### Overview
 
-# Welcome to the Martian Colony Wiki
-
 This wiki serves as a comprehensive resource for residents of our Martian colony, providing detailed information on various aspects of life and technology on the Red Planet. Below are the main categories:
 
 **[Power Generation](power-generation)**: Learn about the diverse methods employed to generate power, including solar arrays, nuclear reactors, and other innovative technologies crucial for sustaining our colony's energy needs.
