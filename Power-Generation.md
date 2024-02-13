@@ -18,19 +18,19 @@ Power generation in our Martian colony is a critical aspect of our infrastructur
 
 2. **Nuclear Power**: Nuclear power plays a critical role in our colony's energy mix, providing a reliable and continuous source of electricity. Compact nuclear reactors are utilized to generate power, offering high energy density and long-term sustainability.
 
-   [Learn more about Compact Nuclear Reactors](#) - *Link to detailed article on compact nuclear reactors*
+   [Learn more about Compact Nuclear Reactors](#)
 
 3. **Wind Power**: In select locations with favorable wind conditions, wind turbines are employed to harness the kinetic energy of Martian winds and convert it into electricity. Wind power supplements our renewable energy portfolio and provides additional resilience to our power grid.
 
-   [Learn more about Martian Wind Power](#) - *Link to detailed article on wind power generation on Mars*
+   [Learn more about Martian Wind Power](#)
 
 4. **Geothermal Power**: Utilizing the heat from Mars' interior, geothermal power generation systems tap into underground heat sources to produce electricity. Geothermal energy provides a stable and reliable source of power, particularly in regions with volcanic activity or geothermal hotspots.
 
-   [Learn more about Geothermal Power on Mars](#) - *Link to detailed article on geothermal power generation on Mars*
+   [Learn more about Geothermal Power on Mars](#)
 
 5. **Biogas Power**: Through the utilization of organic waste and biomass, biogas power generation systems produce methane gas, which is then combusted to generate electricity. Biogas offers a sustainable and renewable energy source while also providing a means of waste management within our colony.
 
-   [Learn more about Biogas Power Generation](#) - *Link to detailed article on biogas power generation*
+   [Learn more about Biogas Power Generation](#)
 
 ## Conclusion
 
