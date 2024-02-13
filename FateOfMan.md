@@ -10,7 +10,7 @@ Our Martian colony represents a bold endeavor in human exploration and colonizat
 
 ### Overview
 
-- [Power Generation](power-generation.md) - Learn about the various methods of power generation utilized in our colony, including solar, nuclear, wind, geothermal, and biogas power.
+- [Power Generation](power-generation) - Learn about the various methods of power generation utilized in our colony, including solar, nuclear, wind, geothermal, and biogas power.
 - [Habitats and Infrastructure](#) - Discover the innovative technologies and design principles behind our colony's habitats, infrastructure, and support systems.
 - [Food Production](#) - Explore the methods and techniques employed in food production within our Martian colony, including hydroponic farming and sustainable agriculture.
 - [Exploration and Research](#) - Delve into the scientific research, exploration missions, and discoveries driving our efforts to understand Mars and its potential for human habitation.
